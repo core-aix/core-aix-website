@@ -4,6 +4,10 @@ title: "Publications"
 
 ### Selected Recent Publications
 
+- S. Wang, H. Woisetschläger, ["Quality-blind detection of settling in agentic AI loops"](/papers/SW_LoopStop2026.pdf), in *International Conference on Learning Representations (ICLR)*, Apr. 2027. [[Abstract]](/papers/sw_loopstop2026.html)
+- L. Yuan, W. Fang, S. Wang, C. Brinton, ["Theory of scene: breaking the symmetry trap in multi-agent LLM coordination"](https://arxiv.org/abs/2609.32939), in *International Conference on Learning Representations (ICLR)*, Apr. 2027.
+- F. Wu, J. Hu, G. Min, S. Wang, ["Preventing rank collapse in federated low-rank adaptation with client heterogeneity"](https://arxiv.org/abs/2602.13486), in *International Conference on Learning Representations (ICLR)*, Apr. 2027.
+- X. Yao, S. Wang, K. S. Chan, M. Ji, "Adaptive discounting of compression error feedback for decentralized learning," in *International Conference on Learning Representations (ICLR)*, Apr. 2027.
 - L. Yuan, W. Fang, S. Wang, C. Brinton, ["PAAC: privacy-aware agentic device-cloud collaboration"](https://arxiv.org/abs/2605.08646), in *Annual Conference on Neural Information Processing Systems (NeurIPS)*, Dec. 2026 (acceptance rate: 25.7%).
 - H. Woisetschläger, N. D. Lane, S. Wang, ["Federation is the way forward for AI agents"](/papers/HW_FedAgents2026.pdf), in *Annual Conference on Neural Information Processing Systems (NeurIPS), Position Paper Track*, Dec. 2026 (acceptance rate: 22.9%). [[Abstract]](/papers/hw_fedagents2026.html)
 - S. Wang, H. Woisetschläger, H.-A. Jacobsen, Mingyue Ji, ["Position: let's develop data probes to fundamentally understand how data affects LLM performance"](https://arxiv.org/abs/2605.18801), in *International Conference on Machine Learning (ICML)*, Jul. 2026. [[Abstract]](/papers/sw_icmlposition2026.html)

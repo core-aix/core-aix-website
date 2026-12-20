@@ -34,6 +34,11 @@
   to = "/papers/sw_icmlposition2026"
   status = 301
 
+[[redirects]]
+  from = "/papers/SW_LoopStop2026.html"
+  to = "/papers/sw_loopstop2026"
+  status = 301
+
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"

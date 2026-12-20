@@ -1,8 +1,8 @@
 {{ define "main" }}
 <article class="single-wrap">
   <header class="single-head">
-    <h1>{{ .Title }}</h1>
-    {{ with .Params.authors }}<p>{{ delimit . ", " }}</p>{{ end }}
+    <h1 class="citation_title">{{ .Title }}</h1>
+    {{ with .Params.authors }}<p class="citation_author">{{ delimit . ", " }}</p>{{ end }}
     <p class="meta">{{ with .Params.venue }}{{ . }}, {{ end }}{{ .Date.Format "2006" }}</p>
   </header>
 

@@ -3,6 +3,12 @@ languageCode = "en-us"
 title = "CORE-AIx"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
+# Lastmod comes from the last commit of each file, so the sitemap reports real edits
+# and never a future date (a paper page's date can be a conference not yet held).
+enableGitInfo = true
+
+[frontmatter]
+  lastmod = [":git", "lastmod", "date"]
 
 [pagination]
   pagerSize = 6
